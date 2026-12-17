@@ -149,3 +149,43 @@
 #shopModal h2{padding:14px 8px;min-height:clamp(64px,13dvh,124px);display:flex;align-items:flex-end;justify-content:center;margin:0 0 6px;border-radius:11px;background:linear-gradient(transparent,#251b35cc),url('art/workshop.webp') center 45%/cover;color:#fff4dc;text-shadow:0 2px #34203b;font-size:clamp(19px,3vw,30px)}
 @media(max-width:680px) and (orientation:portrait){.entry-cover::after{background:linear-gradient(0deg,#291d18e8 0%,#362b2388 29%,transparent 57%)}.entry-top{left:7px;right:7px;top:7px}.entry-top button,.entry-top .dash-money{padding:6px 8px;font-size:12px}.entry-characters,.entry-cover.juwon .entry-characters{left:6%;right:6%;width:88%;height:55%;top:13%;bottom:auto;justify-content:center}.entry-title{bottom:5%;left:6%;width:88%;text-align:center}.entry-title p{margin:0 auto 13px}.entry-title h2{font-size:clamp(27px,7vw,43px)}#coverGo{width:min(100%,320px)}}
 @media(max-height:500px) and (orientation:landscape){.entry-title h2{font-size:clamp(24px,4vw,39px)}.entry-title p{font-size:13px;margin-bottom:12px}#coverGo{min-height:39px;padding:6px 12px;font-size:17px}.entry-top{top:5px;left:6px;right:6px}.entry-top button,.entry-top .dash-money{padding:5px 8px}}
+
+/* v1.19: atmospheric scenery; paint the environment only, never the sprites.
+   Screen blending lifts the darkest ink lines most while preserving highlights. */
+.dash-tile {
+  background-color:#5b574e;
+  background-blend-mode:screen;
+}
+.dash-tile.art-space {background-color:#374b69}
+.dash-center,.cw-scene.park,.cw-scene.house,.cw-scene.shop,.cw-playfield {
+  background-color:#91867a;
+  background-blend-mode:screen;
+}
+.dash-center.room,.cw-scene.house,.cw-playfield {background-color:#97836e}
+.story-frame {
+  background-color:#7a7267!important;
+  background-blend-mode:screen;
+}
+#home::before {
+  background-color:#817f70;
+  background-blend-mode:normal,screen;
+}
+#home .home-scene {
+  background-color:#8e8679;
+  background-blend-mode:normal,screen;
+}
+.entry-cover {
+  background-color:#84796c;
+  background-blend-mode:screen;
+}
+.entry-space {background-color:#435570}
+.entry-room,.entry-workshop,.entry-shop {background-color:#8b7969}
+.cw-maze {
+  /* Preserve the puzzle walls and pieces; only lighten the underlying art. */
+  background-color:#b0a590;
+  background-blend-mode:screen;
+}
+#shopModal h2 {
+  background-color:#827266;
+  background-blend-mode:normal,screen;
+}
