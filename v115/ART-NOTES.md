@@ -13,3 +13,8 @@ Generated with built-in ImageGen: a single transparent matching furniture/intera
 ## v1.22 — child-readable menu navigation
 Generated one transparent 8-icon storybook atlas for rocket, cat playground, rescue equipment, pet supplies, learning, play, maze and room. Each dashboard destination has a large scene-specific illustration and distinct color treatment; entrance covers use matching icons. Weapon shop uses deep teal/navy sci-fi equipment, cat shop rose and cream pet supplies. Unpurchased furniture shows faded item previews rather than empty plus boxes. Character art, store prices, progress, care state and learning logic are unchanged.
 Feeding refresh: ten new matching isolated cat poses for food and squeeze treats (five coat colors). Successful feeding swaps to that cat's meal illustration for 3.2 seconds, animates the chewing/licking motion, shows a short onomatopoeia, plays repeated synthesized eating sounds and returns to the normal sprite with a purr. Coin costs and daily care logic are preserved. Fish retains the original pose with fish cue.
+
+## v1.23
+- Shared scalloped wood menu badges, original rendered icons and a garden background for both children.
+- Dowon: renamed Galaxy Game to 고양이 구출; existing game logic unchanged.
+- Jua by Woowa Brothers, SIL Open Font License 1.1 (see art/storybook/ui123/JUA-OFL.txt).

@@ -343,3 +343,76 @@ body,button,select {letter-spacing:-.025em}
 @keyframes meal-licks{50%{transform:translateY(-1.5%) rotate(-1.4deg)}}
 @keyframes meal-heart{50%{transform:translateY(-5px) scale(1.05)}}
 @media(prefers-reduced-motion:reduce){#catWorld .cw-catbtn.eating .cw-cat,.meal-pop{animation:none!important}}
+
+/* v1.23 — shared premium hand-carved storybook village UI (real separate icons, live text). */
+@font-face{font-family:"Jua Game";src:url('art/storybook/ui123/jua-menu.woff') format('woff');font-display:swap;font-weight:400}
+#dashboard.world-view{background:url('art/storybook/ui123/garden.webp') center/cover no-repeat;border:0;box-shadow:0 12px 42px #17251b60;border-radius:22px;position:relative;padding:clamp(8px,1.6vw,18px);gap:clamp(4px,.9vw,12px);color:#593622;isolation:isolate;overflow:hidden}
+#dashboard.world-view .dash-top{height:clamp(64px,13dvh,116px);flex-shrink:0;gap:clamp(3px,.8vw,10px);align-items:center}
+#dashboard.world-view .dash-top h2{display:grid;place-items:center;height:100%;flex:1;min-width:0;background:url('art/storybook/ui123/title.webp') center/100% 100% no-repeat;color:#583019;text-shadow:none;font-family:"Jua Game","Game Korean",sans-serif;font-weight:400;font-size:clamp(23px,4.15vw,47px);letter-spacing:-.035em;line-height:1;padding:clamp(10px,2dvh,22px) 8% 0;margin:0}
+#dashboard.world-view .dash-top button,#dashboard.world-view .dash-money{height:clamp(36px,6.5dvh,62px);display:flex;align-items:center;justify-content:center;gap:4px;font-family:"Jua Game","Game Korean",sans-serif;font-weight:400;font-size:clamp(13px,2.2vw,25px);text-shadow:none;border:0;box-shadow:none;background:url('art/storybook/ui123/pill.webp') center/100% 100% no-repeat;padding:5px clamp(12px,1.6vw,20px);color:#634328;white-space:nowrap}
+#dashboard.world-view .dash-top button[data-effects]{padding:7px 12px}
+#dashboard.world-view .dash-money{min-width:70px;padding:5px 12px}
+.dash-money img{display:inline-block;width:clamp(23px,4dvh,39px);height:auto;object-fit:contain;vertical-align:middle;flex-shrink:0}
+#dashboard.world-view .dash-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.55fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr) minmax(0,1fr);gap:clamp(2px,.6vw,8px);min-height:0}
+#dashboard.world-view .dash-tile{background:url('art/storybook/ui123/badge.webp') center/100% 100% no-repeat!important;border:0;border-radius:0;box-shadow:none;align-self:center;width:100%;height:auto;aspect-ratio:1.12;max-height:100%;min-height:0;display:flex;justify-content:center;align-items:center;padding:8% 10% 12%;gap:0;filter:drop-shadow(0 5px 4px #3c331c39);transition:transform .14s ease,filter .14s ease}
+#dashboard.world-view .dash-tile:active{transform:scale(.96) translateY(2px);filter:drop-shadow(0 2px 2px #3c331c33)}
+#dashboard.world-view .tile-art{padding:0 8%;width:100%;flex:1 1 0%;min-height:0;overflow:hidden}
+#dashboard.world-view .tile-icon{object-fit:contain;filter:drop-shadow(0 4px 4px #72553d26);height:100%;width:100%;max-width:100%;max-height:100%}
+#dashboard.world-view .tile-caption{background:none!important;min-height:0;padding:1px 0 0;color:#613b22;font-family:"Jua Game","Game Korean",sans-serif;font-weight:400;text-shadow:none;line-height:1.1;letter-spacing:-.032em}
+#dashboard.world-view .tile-caption b{font-weight:400;font-size:clamp(19px,2.8vw,33px);white-space:nowrap}
+#dashboard.world-view .tile-caption small{font-size:clamp(10px,1.45vw,15px);color:#86644a;font-weight:400;white-space:nowrap}
+#dashboard.world-view .dash-center{background:none!important;border:0;box-shadow:none;padding:0 0 5px;gap:4px;overflow:visible;justify-content:flex-end}
+#dashboard.world-view .dash-center::before{display:none}
+#dashboard.world-view .dash-characters{height:auto;flex:1;min-height:0;position:relative;align-items:flex-end;justify-content:center;gap:0;padding:0}
+#dashboard.world-view .dowon .dash-avatar{width:57%;max-width:57%;height:92%;max-height:92%;object-fit:contain;object-position:bottom;align-self:flex-end;filter:drop-shadow(0 6px 3px #513c292f)}
+#dashboard.world-view .dowon .dash-cat{max-width:48%;width:48%;height:auto;align-self:flex-end;margin-left:-4%}
+#dashboard.world-view .dash-cat img{max-width:100%;max-height:43dvh;height:auto;object-fit:contain;object-position:bottom}
+#dashboard.world-view .juwon .dash-avatar{position:absolute;left:50%;bottom:12%;top:auto;height:88%;width:64%;max-width:64%;transform:translateX(-50%);object-fit:contain;object-position:bottom;z-index:0}
+#dashboard.world-view .juwon .dash-cat{position:relative;max-width:35%;width:35%;height:auto;align-self:flex-end;z-index:1;margin:0 -1%}
+#dashboard.world-view .juwon .dash-cat img{max-height:31dvh}
+#dashboard.world-view .dash-cat b{font-family:"Jua Game","Game Korean",sans-serif;font-weight:400;font-size:clamp(13px,2vw,19px);background:#fff2d8eb;border:1px solid #d3a46a;color:#694225;border-radius:14px;padding:3px 9px}
+#dashboard.world-view #dashTalk{width:min(100%,300px);font-family:"Jua Game","Game Korean",sans-serif;font-weight:400;font-size:clamp(13px,1.85vw,20px);background:#fff5dfef;border:1px solid #d8b984;border-radius:20px;box-shadow:0 3px 5px #44281033;margin:3px 0 0;padding:5px 8px;color:#734b2c}
+#dashboard.world-view #dashRoom{display:flex;justify-content:center;align-items:center;gap:5px;width:95%;min-height:clamp(45px,8dvh,72px);font-family:"Jua Game","Game Korean",sans-serif;font-weight:400;color:#57331d;background:url('art/storybook/ui123/pill.webp') center/100% 100% no-repeat;border:0;box-shadow:none;font-size:clamp(13px,1.9vw,23px);padding:8px 14px}
+#dashboard.world-view #dashRoom img{height:clamp(28px,6dvh,53px)}
+.entry-title h2,.story-top h2,.homeCopy h1,.dash-top h2,.cw-nav strong,#shopModal h2,.furniture-heading b{font-family:"Jua Game","Game Korean",sans-serif;font-weight:400;text-shadow:none;letter-spacing:-.025em}
+.entry-title h2{color:#fff6dd;text-shadow:0 2px 4px #35271d99}
+#coverGo,.dash-primary,#catWorld button,.entry-top button{font-family:"Jua Game","Game Korean",sans-serif;font-weight:400;letter-spacing:-.01em}
+#coverGo{background:linear-gradient(#fff4d5,#edc783);color:#59351b;border:2px solid #fff6e0;border-radius:25px;box-shadow:0 3px 0 #ab7b40}
+#shopModal h2::before{background-image:url('art/storybook/ui123/gear.webp')}
+@media(max-width:680px) and (orientation:portrait){
+ #dashboard.world-view{height:min(95dvh,900px);gap:3px;padding:5px}
+ #dashboard.world-view .dash-top{height:clamp(47px,9dvh,76px);gap:3px}
+ #dashboard.world-view .dash-top h2{font-size:clamp(14px,4vw,23px);padding:8px 4% 1%}
+ #dashboard.world-view .dash-top button,#dashboard.world-view .dash-money{height:34px;padding:4px 7px;font-size:13px;min-width:0}
+ #dashboard.world-view .dash-top button[data-effects]{padding:4px}
+ #dashboard.world-view .dash-money img{width:20px}
+ #dashboard.world-view .dash-grid{grid-template-columns:1fr 1fr;grid-template-rows:minmax(125px,1.18fr) minmax(0,1fr) minmax(0,1fr);gap:3px}
+ #dashboard.world-view .dash-center{grid-column:1/3;grid-row:1;min-height:0}
+ #dashboard.world-view .dash-tile{width:min(100%,205px);justify-self:center;aspect-ratio:1.22;padding:7% 10% 10%}
+ #dashboard.world-view .tile-caption b{font-size:clamp(15px,4.8vw,23px)}
+ #dashboard.world-view .tile-caption small{font-size:11px}
+ #dashboard.world-view .dash-characters{width:78%}
+ #dashboard.world-view .dowon .dash-avatar{width:34%;height:100%}
+ #dashboard.world-view .dowon .dash-cat{max-width:27%;width:27%;height:100%}
+ #dashboard.world-view .juwon .dash-avatar{height:100%;width:30%;position:relative;left:auto;bottom:auto;transform:none;max-width:30%;align-self:flex-end}
+ #dashboard.world-view .juwon .dash-cat{max-width:25%;height:85%;width:25%}
+ #dashboard.world-view .dash-cat img{max-height:calc(100% - 21px);width:auto}
+ #dashboard.world-view .dash-cat b{font-size:11px;padding:2px 5px}
+ #dashboard.world-view #dashTalk{font-size:12px;padding:2px 5px}
+ #dashboard.world-view #dashRoom{min-height:30px;font-size:12px;padding:3px 9px}
+ #dashboard.world-view #dashRoom img{height:23px}
+}
+@media(max-height:500px) and (orientation:landscape){
+ #dashboard.world-view{padding:4px;gap:3px}
+ #dashboard.world-view .dash-top{height:48px}
+ #dashboard.world-view .dash-top h2{font-size:clamp(19px,3.8vw,28px);padding:6px 6% 0}
+ #dashboard.world-view .dash-top button,#dashboard.world-view .dash-money{height:34px;font-size:14px;padding:3px 9px}
+ #dashboard.world-view .dash-tile{max-height:100%;width:auto;max-width:100%;aspect-ratio:1.25;padding:5px 12px 8px;justify-self:center}
+ #dashboard.world-view .tile-caption b{font-size:clamp(13px,2.5vw,21px)}
+ #dashboard.world-view .tile-caption small{font-size:10px}
+ #dashboard.world-view #dashTalk{padding:3px;margin:0;font-size:12px}
+ #dashboard.world-view #dashRoom{min-height:29px;font-size:12px;padding:2px 8px}
+ #dashboard.world-view #dashRoom img{height:22px}
+}
+
+#dashboard.world-view .dash-center{flex-direction:column;flex-wrap:nowrap;align-items:center;align-content:normal}
