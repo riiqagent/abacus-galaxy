@@ -1,0 +1,9 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+let els={},calls=[];const no=()=>{};
+function el(){return {hidden:false,innerHTML:'',textContent:'',querySelectorAll(sel){if(sel==='[data-action]')return Array.from(this.innerHTML.matchAll(/data-action="([a-z]+)"/g),m=>({dataset:{action:m[1]}}));return[]}}}
+const w={GameMusic:{start:no,stop:no,sync:no},GalaxyNav:{ready:()=>calls.push('galaxy'),shop:()=>calls.push('weapons')},CatWorld:{park:(cb,mode)=>calls.push('park:'+mode),juwon:mode=>calls.push('juwon:'+mode)}};
+const ctx={window:w,document:{getElementById:k=>els[k]??=el()},localStorage:{getItem:()=>null,setItem:no}};vm.createContext(ctx);
+let source=fs.readFileSync('dashboard.js','utf8').replace('w.CatDashboard={open};','w.CatDashboard={open,cover};');vm.runInContext(source,ctx);
+for(const mode of ['dowon','juwon'])for(const [a, expected] of [['earn',mode==='dowon'?'galaxy':'juwon:learn'],['visit',mode==='dowon'?'park:park':'juwon:play'],['shop',mode==='dowon'?'weapons':'juwon:shop'],['last',mode==='dowon'?'park:shop':'juwon:walk']]){w.CatDashboard.open(mode,true);w.CatDashboard.cover(a);assert(els.dashboard.innerHTML.includes('entry-cover'));assert(els.dashboard.innerHTML.includes(mode==='dowon'?'boy.webp':'juwon.webp'));els.coverBack.onclick();assert(els.dashboard.innerHTML.includes('dash-grid'));w.CatDashboard.cover(a);els.coverGo.onclick();assert.equal(calls.at(-1),expected);assert.equal(els.dashboard.hidden,true)}
+const html=fs.readFileSync('index.html','utf8'),sw=fs.readFileSync('sw.js','utf8');for(const m of html.matchAll(/(?:src|href)="([^"]+\.(?:js|css)\?v=118)"/g)){assert(sw.includes("'./"+m[1]+"'"));assert(fs.existsSync(m[1].split('?')[0]))}
+console.log('PASS: 8 illustrated location covers and back/enter routes; all versioned assets in offline cache.');
