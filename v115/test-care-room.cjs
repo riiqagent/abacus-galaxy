@@ -1,0 +1,10 @@
+const assert=require('node:assert/strict'),vm=require('node:vm'),fs=require('node:fs');
+const map=new Map(),storage={getItem:k=>map.get(k)||null,setItem:(k,v)=>map.set(k,v)},w={};
+vm.runInNewContext(fs.readFileSync('care-room.js','utf8'),{window:w,localStorage:storage,Intl,Date});
+let C=w.JuwonCare,balance=200,costs=0,pay=n=>{if(n>balance)return false;balance-=n;costs++;return true};
+const d='2026-12-17',next='2026-12-18';
+assert.equal(C.status(d).owned.length,0);assert(C.buy('scratch',pay).ok);assert.equal(balance,140);assert(!C.buy('scratch',pay).ok);assert.equal(costs,1);assert(C.buy('tower',pay).ok);assert.equal(balance,20);assert(!C.buy('cushion',pay).ok);assert.equal(C.status(d).owned.length,2);
+assert(C.mark('feed',d).fresh);assert(!C.mark('feed',d).fresh);assert.equal(C.status(d).done.length,1);assert(C.mark('play',d).fresh);const done=C.mark('rest',d);assert(done.completed);assert(done.message.includes('주원이 최고'));assert(!C.mark('rest',d).completed);
+assert.equal(C.status(next).done.length,0);assert.equal(C.status(next).previous.count,3);assert.equal(C.status(next).owned.length,2);C.mark('play',next);assert.equal(C.status(next).done.length,1);assert.equal(C.status(d).done.length,3);
+vm.runInNewContext(fs.readFileSync('care-room.js','utf8'),{window:w,localStorage:storage,Intl,Date});assert.equal(w.JuwonCare.status(next).owned.length,2);assert.equal(w.JuwonCare.status(next).done.length,1);
+console.log('PASS: 4 fixed items, one purchase per item, insufficient coins, completed daily actions, no duplicate completion, rollover and reload persistence.');
