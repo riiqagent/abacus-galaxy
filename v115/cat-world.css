@@ -416,3 +416,67 @@ body,button,select {letter-spacing:-.025em}
 }
 
 #dashboard.world-view .dash-center{flex-direction:column;flex-wrap:nowrap;align-items:center;align-content:normal}
+
+/* v1.24 — shopkeepers, product inspection and a separate purchase confirmation. */
+#shopModal .merchant-dialog,#catWorld.merchant-world{width:min(100%,1080px);height:min(94dvh,820px);max-height:100%;padding:clamp(7px,1.5vw,17px);display:flex;flex-direction:column;gap:clamp(6px,1.1vw,13px);border-radius:22px;overflow:hidden;color:#573b26;font-family:"Jua Game","Game Korean",sans-serif;font-weight:400;background:#f6e5c5;border:3px solid #c89c60;box-shadow:0 8px 35px #151c3080}
+#catWorld.merchant-world[hidden]{display:none!important}
+#shopModal .weapon-merchant{background:#252e35;border-color:#bd9765;color:#fff0cb}
+.merchant-header{display:flex;align-items:center;gap:8px;flex-shrink:0;min-height:42px}
+.merchant-header h2,#shopModal .merchant-header h2{font:400 clamp(22px,4vw,44px)/1.1 "Jua Game","Game Korean",sans-serif;letter-spacing:-.03em;flex:1;text-align:center;margin:0;min-height:0;padding:4px 0;color:inherit;background:none;display:block;text-shadow:none}
+#shopModal .merchant-header h2::before{display:none}
+.merchant-header button,.merchant-wallet{white-space:nowrap;display:flex;align-items:center;justify-content:center;gap:5px;background:#fff4db!important;border:1px solid #cfa66e!important;border-radius:14px;color:#644328!important;padding:7px 12px;font:400 clamp(13px,2vw,21px)/1.2 "Jua Game","Game Korean",sans-serif}
+.merchant-wallet img,.product-price img{width:clamp(18px,3vw,30px);height:auto;object-fit:contain}
+.merchant-stage{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);border-radius:17px;overflow:hidden;border:2px solid #ba965d;background:#d9b988;isolation:isolate}
+.weapon-merchant .merchant-stage{background:#283a43;border-color:#9d784a}
+.merchant-catalog{min-height:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr));gap:clamp(5px,1vw,12px);padding:clamp(7px,1.5vw,16px);align-items:stretch;background:linear-gradient(145deg,#efdab2,#c49b63)}
+.weapon-merchant .merchant-catalog{background:linear-gradient(145deg,#142d38,#425565)}
+.merchant-product{min-width:0;min-height:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:3px;padding:clamp(3px,.8vw,9px);border-radius:19px!important;border:2px solid #bb945b!important;color:#624226!important;background:linear-gradient(150deg,#fff8e9,#f7deb3)!important;box-shadow:0 3px 0 #674a2c55;font:400 clamp(13px,2.3vw,24px)/1.1 "Jua Game","Game Korean",sans-serif;text-align:center}
+.weapon-merchant .merchant-product{background:linear-gradient(150deg,#fff5dd,#d6bea0)!important;border-color:#bb9969!important}
+.merchant-product[aria-pressed=true]{outline:3px solid #ffcf64;outline-offset:1px;background:linear-gradient(150deg,#fffbea,#ffecb7)!important;box-shadow:0 0 16px #ffe59b70}
+.merchant-product>img{width:92%;height:0;min-height:0;flex:1 1 0%;object-fit:contain}
+.merchant-product b{font-weight:400;white-space:nowrap}
+.merchant-product small{font:400 clamp(9px,1.4vw,13px)/1.15 "Game Korean",sans-serif;color:#765b43;white-space:normal}
+.product-price{display:flex;align-items:center;gap:3px;justify-content:center;color:#805425;font-size:clamp(14px,2vw,21px)}
+.merchant-portrait{min-width:0;min-height:0;background-size:cover;background-position:78% center;background-repeat:no-repeat}
+.weapon-portrait{background-image:url('art/storybook/shops/armorer.webp')}
+.pet-portrait{background-image:url('art/storybook/shops/petkeeper.webp')}
+.merchant-dialogue{min-height:clamp(80px,14dvh,135px);display:flex;align-items:center;gap:10px;border:2px solid #bc955e;border-radius:18px;background:linear-gradient(150deg,#fff8e8,#f1dcb8);color:#624129;padding:clamp(8px,1.5vw,17px);flex-shrink:0}
+.weapon-merchant .merchant-dialogue{border-color:#9c784c;background:linear-gradient(145deg,#493a2f,#2d2d2c);color:#fff2d5}
+.merchant-speech{flex:1;min-width:0}
+.merchant-speech>b{font-size:clamp(13px,1.8vw,19px);font-weight:400;color:#9a652f}
+.weapon-merchant .merchant-speech>b{color:#e1b873}
+.merchant-speech p,#shopModal .merchant-speech p{font:400 clamp(15px,2.4vw,27px)/1.25 "Jua Game","Game Korean",sans-serif;margin:4px 0 0;text-align:left;word-break:keep-all}
+.merchant-confirm{display:flex;align-items:center}
+.merchant-buy{max-width:42%;white-space:normal;background:linear-gradient(#fff0c7,#d9a556)!important;color:#57361e!important;border:2px solid #b6833e!important;border-radius:15px!important;font:400 clamp(13px,2vw,23px)/1.2 "Jua Game","Game Korean",sans-serif;padding:10px 14px;box-shadow:0 3px 0 #825a3755}
+.merchant-confirm .merchant-buy{max-width:none}
+.merchant-buy:disabled{opacity:.48}
+.merchant-cats{display:flex;align-items:end;justify-content:center;gap:5px;flex-shrink:0;height:clamp(67px,16dvh,145px);overflow-x:auto;overflow-y:hidden}
+.merchant-cats .cw-catbtn{flex:0 0 auto;min-width:58px;width:clamp(65px,16vw,145px);height:100%;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;border:2px solid transparent;background:transparent;box-shadow:none;border-radius:14px;padding:1px;color:#624129}
+.merchant-cats .cw-catbtn.chosen{border-color:#bda368;background:#fff8dfaa}
+.merchant-cats .cw-cat{min-height:0;height:82%;width:100%;max-width:100%;display:flex;align-items:center;justify-content:center}
+.merchant-cats .cw-cat img{width:100%;height:100%;object-fit:contain;max-height:100%}
+.merchant-cats .cw-catbtn b{font:400 clamp(11px,1.6vw,19px)/1.1 "Jua Game","Game Korean",sans-serif}
+.merchant-cats .cw-catbtn.eating .cw-cat{max-height:80%}
+.merchant-cats .cw-catbtn.eating .cw-cat img{width:100%;height:100%;object-fit:contain}
+@media(max-width:680px) and (orientation:portrait){
+ #shopModal .merchant-dialog,#catWorld.merchant-world{padding:6px;gap:5px;height:94dvh}
+ .merchant-stage{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}
+ .merchant-catalog{padding:5px;gap:5px}
+ .merchant-product{border-radius:12px!important;font-size:clamp(11px,3.8vw,17px);padding:3px}
+ .merchant-product small{font-size:9px}.merchant-product .product-price{font-size:13px}
+ .merchant-header h2,#shopModal .merchant-header h2{font-size:23px}
+ .merchant-header button,.merchant-wallet{padding:6px;font-size:13px}
+ .merchant-dialogue{padding:8px;min-height:100px;gap:5px}
+ .merchant-speech p,#shopModal .merchant-speech p{font-size:16px}
+ .merchant-buy{font-size:14px;padding:8px}
+}
+@media(max-height:500px) and (orientation:landscape){
+ #shopModal .merchant-dialog,#catWorld.merchant-world{padding:5px;gap:4px}
+ .merchant-header{min-height:30px}.merchant-header h2,#shopModal .merchant-header h2{font-size:24px}
+ .merchant-header button,.merchant-wallet{padding:4px 8px;font-size:13px}
+ .merchant-catalog{padding:5px;gap:4px}
+ .merchant-product{padding:3px;border-radius:10px!important;font-size:14px;gap:0}.merchant-product small{font-size:9px}.product-price{font-size:13px}
+ .merchant-dialogue{min-height:55px;padding:5px;font-size:12px}
+ .merchant-speech p,#shopModal .merchant-speech p{font-size:15px}.merchant-speech>b{font-size:11px}
+ .merchant-buy{font-size:14px;padding:5px}.merchant-cats{height:62px}
+}

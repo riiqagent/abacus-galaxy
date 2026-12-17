@@ -1,0 +1,12 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
+let text=fs.readFileSync('galaxy.js','utf8'),html=fs.readFileSync('index.html','utf8'),cat=fs.readFileSync('cat-world.js','utf8');
+const els={},$=id=>els[id]??={hidden:false,disabled:false,textContent:'',setAttribute(){}};
+$('shopModal').hidden=true;$('petModal').hidden=true;
+let ctx={$,player:'dowon',paused:false,shopWasPaused:false,selectedWeapon:'',coins:300,stock:{double:0,laser:0,storm:0,shield:0},catalog:{double:{price:250,label:'이중 대포',info:'두 발'},laser:{price:300,label:'레이저',info:'세 번'},storm:{price:500,label:'폭풍',info:'다섯 적'},shield:{price:300,label:'방어막',info:'한 번'}},slotDefs:[['Double','double'],['Laser','laser'],['Storm','storm'],['Shield','shield']],charges:0,shield:false,running:true,over:false,rescued:0,window:{CatWorld:{weaponCount:()=>0,noteWeapon:()=>{}},GameMusic:{fx(){},speak(){}}},saveStock(){}};ctx.addCoins=n=>ctx.coins+=n;
+vm.createContext(ctx);vm.runInContext(text.slice(text.indexOf('function shopHud()'),text.indexOf('function useWeapon(')),ctx);
+ctx.openShop();assert.equal(ctx.coins,300);assert($('buyDouble').hidden);
+ctx.chooseWeapon('double');assert.equal(ctx.coins,300);assert(!$('buyDouble').hidden);assert($('buyLaser').hidden);assert($('weaponSpeech').textContent.includes('두 발'));
+ctx.buy('double');assert.equal(ctx.coins,50);assert.equal(ctx.stock.double,1);assert($('buyDouble').disabled);
+ctx.buy('double');assert.equal(ctx.coins,50);ctx.chooseWeapon('storm');assert($('buyStorm').disabled);assert($('weaponSpeech').textContent.includes('부족'));ctx.closeShop();assert($('shopModal').hidden);
+assert(cat.includes("confirm.disabled=!owned&&coins()<item.price"));assert(cat.includes("confirm.disabled=true;feed(pendingMeal)"));assert(html.includes('merchant-portrait weapon-portrait'));
+console.log('PASS: select item without spending, explicit purchase, balance and stock update, insufficient coins, return to game; pet shop confirmation hooks.');

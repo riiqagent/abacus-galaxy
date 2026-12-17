@@ -18,3 +18,9 @@ Feeding refresh: ten new matching isolated cat poses for food and squeeze treats
 - Shared scalloped wood menu badges, original rendered icons and a garden background for both children.
 - Dowon: renamed Galaxy Game to 고양이 구출; existing game logic unchanged.
 - Jua by Woowa Brothers, SIL Open Font License 1.1 (see art/storybook/ui123/JUA-OFL.txt).
+
+## v1.24
+- Original storybook shopkeepers: a stern but kind rescue-gear craftsman and a cheerful cat-shop owner.
+- Illustrated inventory selection, explicit buy confirmation, price and balance, merchant item descriptions and purchase feedback; optional Korean device speech when installed.
+- Existing weapon inventory, feeding behavior, coin costs and saved data preserved. Pet-shop purchases feed the selected cat immediately, as before; existing stocked treats are used first.
+- Corrected offline cache status check to current cache version.
