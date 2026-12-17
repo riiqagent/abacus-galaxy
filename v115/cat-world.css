@@ -267,3 +267,79 @@ body,button,select {letter-spacing:-.025em}
 @media(max-width:680px) and (orientation:portrait){.daily-care{flex-direction:column;align-items:stretch;gap:4px;padding:6px}.daily-title{justify-content:space-between}.daily-task{font-size:11px}.daily-task i{width:18px;height:18px}.furniture-grid{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr))}.furniture-room{min-height:250px}.furniture-pets{height:55px}.furniture-slot small{font-size:11px}.care-buttons button{font-size:12px!important}.dash-room-button{padding:4px 3px!important}.juwon .dash-characters{min-height:42px}}
 @media(max-height:500px) and (orientation:landscape){.daily-care{padding:3px 6px;gap:5px}.daily-task{padding:3px 2px;font-size:11px}.daily-task i{width:18px;height:18px}.furniture-room{padding:4px;min-height:120px}.furniture-pets{height:35px}.furniture-message{padding:3px;min-height:22px;font-size:12px}#catWorld .care-buttons button{min-height:32px;padding:3px}.care-footer button{padding:4px!important}.furniture-heading{font-size:13px}.furniture-slot small{font-size:10px}}
 @media(prefers-reduced-motion:reduce){.furniture-slot img,.furniture-pets{animation:none!important}}
+
+/* v1.22 visual-first navigation: colorful, tangible storybook objects on quiet backgrounds. */
+.dash-tile.menu-rocket,.entry-cover.menu-rocket {
+  background-image:linear-gradient(145deg,#152a5880,#5b529a18 58%,#1e3263bd),url('art/storybook/space.webp');
+  background-color:#203666;
+}
+.dash-tile.menu-park,.entry-cover.menu-park {
+  background-image:linear-gradient(145deg,#a0d18179,#c6e9a31c 50%,#477e567f),url('art/storybook/park.webp');
+  background-color:#7fb76d;
+}
+.dash-tile.menu-gear,.entry-cover.menu-gear {
+  background-image:linear-gradient(140deg,#113e52e8,#1a657ab3 65%,#214756e3),url('art/storybook/workshop.webp');
+  background-color:#184655;
+}
+.dash-tile.menu-petshop,.entry-cover.menu-petshop {
+  background-image:linear-gradient(150deg,#ffe2e9c9,#f9b8b891 60%,#c66e8d8c),url('art/storybook/shop.webp');
+  background-color:#eeb1bc;
+}
+.dash-tile.menu-learn,.entry-cover.menu-learn {
+  background-image:linear-gradient(145deg,#ffdf89bc,#fff2c9a8 54%,#e5a94b92),url('art/storybook/room.webp');
+  background-color:#edbc62;
+}
+.dash-tile.menu-play,.entry-cover.menu-play {
+  background-image:linear-gradient(145deg,#a8e6e1cf,#dbf3d39c 55%,#65bcb9ad),url('art/storybook/room.webp');
+  background-color:#86cdc5;
+}
+.dash-tile.menu-maze,.entry-cover.menu-maze {
+  background-image:linear-gradient(145deg,#b9e493a1,#e2eeb246 55%,#91b96891),url('art/storybook/walk.webp');
+  background-color:#91b968;
+}
+.dash-tile[class*="menu-"],.entry-cover[class*="menu-"]{background-blend-mode:normal;background-size:cover;background-position:center}
+.dash-tile{justify-content:flex-end;gap:0;transition:transform .16s,box-shadow .16s}
+.tile-art{display:grid;place-items:center;flex:1 1 0%;min-height:0;width:100%;padding:clamp(5px,1.6vw,18px);padding-bottom:0;overflow:hidden}
+.tile-icon{display:block;width:100%;height:100%;min-height:0;max-width:100%;max-height:100%;object-fit:contain;filter:drop-shadow(0 6px 5px #31251b38);pointer-events:none}
+.tile-caption{flex-shrink:0;min-height:clamp(38px,8dvh,68px);justify-content:center;padding:8px 4px;background:linear-gradient(transparent,#242a39d9 43%);text-shadow:0 1px 3px #211610}
+.menu-park .tile-caption,.menu-maze .tile-caption{background:linear-gradient(transparent,#376041ed 43%)}
+.menu-gear .tile-caption{background:linear-gradient(transparent,#164557f0 43%)}
+.menu-petshop .tile-caption{background:linear-gradient(transparent,#954f65ee 43%)}
+.menu-learn .tile-caption{background:linear-gradient(transparent,#966021e8 43%)}
+.menu-play .tile-caption{background:linear-gradient(transparent,#376e70e6 43%)}
+.entry-menu-icon{position:absolute;left:7%;top:11%;width:35%;height:40%;object-fit:contain;z-index:0;pointer-events:none;filter:drop-shadow(0 8px 6px #24212c44)}
+.entry-cover.menu-gear::after{background:linear-gradient(90deg,#102e45ae,transparent 72%),linear-gradient(0deg,#0d2c3f8a,transparent 70%)}
+.entry-cover.menu-petshop::after{background:linear-gradient(90deg,#7144599e,transparent 72%),linear-gradient(0deg,#693b4b8e,transparent 70%)}
+#shopModal h2{background:linear-gradient(145deg,#163b53e8,#1f657bc4),url('art/storybook/workshop.webp') center/cover;background-blend-mode:normal;position:relative;padding-left:clamp(65px,12vw,120px)}
+#shopModal h2::before{content:'';position:absolute;left:8px;top:5px;bottom:5px;width:clamp(55px,11vw,110px);background:url('art/storybook/menu/gear.webp') center/contain no-repeat}
+.cw-scene.shop{background-image:linear-gradient(140deg,#ffe3e9ba,#f6b5ba70),url('art/storybook/shop.webp');background-blend-mode:normal}
+#dashRoom{display:flex;align-items:center;justify-content:center;gap:5px;line-height:1.2;padding:4px}
+#dashRoom img{height:clamp(28px,6dvh,52px);width:auto;object-fit:contain;flex-shrink:0}
+.slot-outline{position:relative;width:83%;max-width:180px;aspect-ratio:1}
+.slot-outline img{width:100%;height:100%;object-fit:contain;opacity:.52;filter:saturate(.68)}
+.slot-outline span{position:absolute;right:2px;bottom:2px;background:#fff9e9e8;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font-size:21px;font-weight:bold;color:#926c3f;border:1px solid #d7ba8e}
+@media(max-width:680px) and (orientation:portrait){
+ .tile-art{padding:3px 6px 0}
+ .tile-caption{min-height:34px;padding:4px 2px}
+ .tile-caption b{font-size:clamp(12px,3.7vw,18px)}
+ .tile-caption small{font-size:clamp(9px,2.8vw,13px)}
+ .entry-menu-icon{left:3%;top:17%;width:39%;height:40%}
+ .entry-characters,.entry-cover.juwon .entry-characters{left:auto;right:3%;width:56%;height:52%;top:13%}
+ #dashRoom img{height:25px}
+}
+@media(max-height:480px) and (orientation:landscape){
+ .tile-art{padding:3px 7px 0}
+ .tile-caption{min-height:30px;padding:4px 2px}
+ .tile-caption b{font-size:clamp(13px,2.3vw,18px)}
+ .entry-menu-icon{height:36%;top:7%}
+ #dashRoom img{height:25px}
+}
+/* Feeding: a visible meal pose, chewing/licking beat and warm response. */
+#catWorld .cw-catbtn.eating{position:relative;flex:0 1 36%;max-width:225px;overflow:visible}
+#catWorld .cw-catbtn.eating .cw-cat{width:clamp(100px,20vw,218px);max-width:100%;height:auto;max-height:65dvh;animation:meal-bites .36s ease-in-out 8;transform-origin:50% 85%}
+#catWorld .cw-catbtn.eating.meal-snack .cw-cat{animation:meal-licks .42s ease-in-out 7}
+.meal-pop{position:absolute;justify-content:center;top:-8px;right:0;background:#fff5d9;border:1px solid #d4ad77;border-radius:18px;color:#b16466;font-size:clamp(12px,2vw,20px);font-weight:900;padding:4px 10px;box-shadow:0 2px 8px #563c2422;animation:meal-heart .8s ease-in-out infinite;pointer-events:none}
+@keyframes meal-bites{50%{transform:translateY(2%) scale(1.025,.975)}}
+@keyframes meal-licks{50%{transform:translateY(-1.5%) rotate(-1.4deg)}}
+@keyframes meal-heart{50%{transform:translateY(-5px) scale(1.05)}}
+@media(prefers-reduced-motion:reduce){#catWorld .cw-catbtn.eating .cw-cat,.meal-pop{animation:none!important}}
