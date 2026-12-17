@@ -30,3 +30,9 @@ Feeding refresh: ten new matching isolated cat poses for food and squeeze treats
 - Dowon story: existing four-panel narrative preserved, now paired with small illustrated story icons and cream caption plates.
 - Entry covers, launch and rescue result dialogs, hearts and weapon buttons use the matching soft 3D icons; new UFO, rescue capsule, trophy and heart icons.
 - Existing story sequence, purchases, coins, learning, rescue logic and saved data continue unchanged.
+
+## v1.26
+- Whole-game style pass: original space rescue ship, alien and boss sprites, storybook space background, warm arithmetic panel and illustrated weapon slots.
+- Consistent illustrated buttons and heading plaques in park, learning, care room, shop, play, maze, adoption, party and rewards.
+- Original learning item illustrations (counting and shape recognition), ball, feather wand, cake and envelope. Geometric problem marks and Go stones retain unambiguous educational shapes.
+- Story poster fits available height without clipping bottom captions. All gameplay, scores, prices, saved data and learning difficulty remain unchanged.
