@@ -668,3 +668,16 @@ body:has(#home:not([hidden])) #offline{color:#fff9e7;text-shadow:0 1px 3px #3b44
  .shape-object-art{height:50px;width:60px}
  #catWorld .cw-maze{width:min(100%,63dvh,560px)}
 }
+
+/* v1.27 — the approved illustrated title screen, with genuine accessible hit targets. */
+#home:not([hidden]){padding:0 0 max(22px,env(safe-area-inset-bottom));gap:0;background:radial-gradient(ellipse at center,#859859,#33482e);justify-content:center}
+#home:not([hidden])::before{display:block;content:"";position:absolute;inset:-16px;background:url('art/storybook/home-127.webp') center/cover no-repeat;filter:blur(16px) brightness(.76);z-index:-1}
+#home .home-poster{position:relative;flex:none;width:min(100%,calc((100dvh - max(22px,env(safe-area-inset-bottom))) * 4 / 3));aspect-ratio:4/3;overflow:hidden;box-shadow:0 6px 30px #21382033}
+#home .home-poster-art{display:block;width:100%;height:100%;object-fit:contain}
+#home .home-poster-controls{position:absolute;inset:0;pointer-events:none}
+#home .home-poster-controls button{position:absolute;top:75.2%;height:19.4%;width:32.3%;margin:0;padding:0;border:0;border-radius:27%;background:transparent;box-shadow:none;pointer-events:auto;cursor:pointer;touch-action:manipulation;transition:background .12s,box-shadow .12s}
+#home #dowon{left:15.3%}
+#home #juwon{left:51.4%}
+#home .home-poster-controls button:active{background:#fff0b530;box-shadow:inset 0 0 0 3px #fff9dba0}
+#home .home-poster-controls button:focus-visible{outline:3px solid #fff9ce;outline-offset:2px;box-shadow:0 0 0 5px #684220}
+#home .home-accessible{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}

@@ -36,3 +36,8 @@ Feeding refresh: ten new matching isolated cat poses for food and squeeze treats
 - Consistent illustrated buttons and heading plaques in park, learning, care room, shop, play, maze, adoption, party and rewards.
 - Original learning item illustrations (counting and shape recognition), ball, feather wand, cake and envelope. Geometric problem marks and Go stones retain unambiguous educational shapes.
 - Story poster fits available height without clipping bottom captions. All gameplay, scores, prices, saved data and learning difficulty remain unchanged.
+
+## v1.27
+- Approved original 4:3 cover: freestanding rounded title lettering, both children playing with all three cats in the garden.
+- Illustrated player buttons remain real accessible HTML controls; complete artwork fits any screen without cropping.
+- Offline cache version advanced; all gameplay scripts, local-storage keys and progress rules remain unchanged.
