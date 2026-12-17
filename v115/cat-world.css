@@ -480,3 +480,80 @@ body,button,select {letter-spacing:-.025em}
  .merchant-speech p,#shopModal .merchant-speech p{font-size:15px}.merchant-speech>b{font-size:11px}
  .merchant-buy{font-size:14px;padding:5px}.merchant-cats{height:62px}
 }
+
+/* v1.25 — same carved wood, soft storybook icons and typography from opening to rescue. */
+#home:not([hidden]){background:url('art/storybook/ui123/garden.webp') center/cover no-repeat;isolation:isolate;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:clamp(8px,2vh,20px) clamp(10px,4vw,50px) max(22px,calc(env(safe-area-inset-bottom) + 17px));gap:clamp(4px,1vh,10px);color:#603b23;font-family:"Jua Game","Game Korean",sans-serif}
+#home::before{display:none}
+.home-header{flex:0 0 clamp(76px,17dvh,148px);width:min(90%,820px);display:grid;place-items:center;background:url('art/storybook/ui123/title.webp') center/100% 100% no-repeat;padding:clamp(12px,2.7dvh,25px) 9% 0;filter:drop-shadow(0 5px 4px #5c412c39)}
+.home-header h1{font:400 clamp(28px,5.8vw,68px)/1.1 "Jua Game","Game Korean",sans-serif;color:#61391e;margin:0;letter-spacing:-.04em;white-space:nowrap}
+#home .home-scene{position:relative;display:flex;justify-content:center;align-items:end;width:min(90%,900px);flex:1 1 0;min-height:0;height:auto;max-height:none;aspect-ratio:auto;background:none;overflow:visible;border:0;box-shadow:none}
+#home .home-cats{position:static;height:100%;width:100%;max-width:760px;padding:0;display:flex;align-items:flex-end;justify-content:center;gap:clamp(5px,2.5vw,28px)}
+#home .cover-cat{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;width:30%;height:100%;min-height:0}
+#home .cover-cat img{display:block;max-width:100%;width:auto;height:calc(100% - 28px);max-height:calc(100% - 28px);object-fit:contain;object-position:bottom;transform:none;filter:drop-shadow(0 6px 3px #2e402250)}
+#home .cover-cat:nth-child(2) img{transform:scale(1.04);transform-origin:bottom}
+#home .cover-cat span{padding:3px 15px;border-radius:16px;background:#fff5e2ed;color:#67472d;border:1px solid #d4b381;font-size:clamp(14px,2.1vw,22px);line-height:1.1}
+#home .homePlayers{width:min(92%,700px);height:clamp(145px,29dvh,250px);flex-shrink:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(9px,4vw,40px);align-items:stretch}
+#home .homePlayers button{min-width:0;height:100%;min-height:0;background:url('art/storybook/ui123/badge.webp') center/100% 100% no-repeat!important;border:0;box-shadow:none;filter:drop-shadow(0 5px 4px #52372740);padding:6% 10% 10%;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1px;color:#60391f;font:400 clamp(22px,3.4vw,36px)/1.1 "Jua Game","Game Korean",sans-serif;text-shadow:none;transition:transform .15s}
+#home .homePlayers button:active{transform:scale(.96)}
+#home .homePlayers small{font:400 clamp(11px,1.65vw,16px)/1.1 "Jua Game","Game Korean",sans-serif;color:#886344;white-space:nowrap}
+#home .player-illustration{display:flex;width:100%;min-height:0;flex:1 1 0;align-items:center;justify-content:center;gap:3%;overflow:hidden}
+#home .player-illustration img{position:static;display:block;width:auto;max-width:55%;height:100%;max-height:100%;object-fit:contain;filter:drop-shadow(0 3px 3px #72523038)}
+#home .player-illustration .player-prop{max-width:46%;height:85%}
+body:has(#home:not([hidden])) #offline{color:#fff9e7;text-shadow:0 1px 3px #3b4421}
+#dashboard.storybook-opening{background:url('art/storybook/ui123/garden.webp') center/cover no-repeat;border:0;box-shadow:0 9px 32px #12251975;gap:clamp(6px,1vw,13px);padding:clamp(8px,1.6vw,18px)}
+#dashboard.storybook-opening .story-top{height:clamp(57px,12dvh,104px);flex-shrink:0;align-items:center}
+#dashboard.storybook-opening .story-top h2{background:url('art/storybook/ui123/title.webp') center/100% 100% no-repeat;display:grid;place-items:center;height:100%;padding:clamp(8px,1.8vh,20px) 8% 0;font:400 clamp(24px,4.2vw,46px)/1.1 "Jua Game","Game Korean",sans-serif;color:#653c22}
+#dashboard.storybook-opening .story-top button,.storybook-entry .entry-top button,.storybook-entry .entry-top .dash-money{background:url('art/storybook/ui123/pill.webp') center/100% 100% no-repeat;border:0;box-shadow:none;color:#634328;font:400 clamp(13px,1.8vw,20px)/1.2 "Jua Game","Game Korean",sans-serif;padding:10px 15px}
+.storybook-opening .story-poster-wrap{padding:3px}
+.storybook-opening .story-poster{width:min(100%,calc((94dvh - 220px) * 1.468));aspect-ratio:474/323;border:4px solid #e9c48d;border-radius:17px;box-shadow:0 4px 0 #946c3f,0 7px 16px #513d2b42;background:#cfa679}
+.storybook-opening .story-overlay>div{border:2px solid #efc58f80;min-height:0}
+.storybook-opening .story-overlay span,.storybook-opening .story-overlay>div:nth-child(n+3) span{width:94%;min-height:0;margin-bottom:5px;border:1px solid #cda26a;box-shadow:0 3px 6px #5e42294d;background:#fff0d6f2;border-radius:14px;display:flex;align-items:center;justify-content:center;gap:5px;padding:5px;color:#633e23;font:400 clamp(12px,1.95vw,20px)/1.15 "Jua Game","Game Korean",sans-serif;text-shadow:none;word-break:keep-all}
+.storybook-opening .story-overlay span img{width:clamp(26px,5vw,52px);height:clamp(26px,5vw,52px);object-fit:contain;flex-shrink:0}
+#storyPlay{align-self:center;width:min(90%,440px);display:flex;align-items:center;justify-content:center;gap:9px;background:url('art/storybook/ui123/pill.webp') center/100% 100% no-repeat;border:0;box-shadow:none;filter:drop-shadow(0 3px 3px #513b2d45);padding:5px 20px;font:400 clamp(19px,3vw,30px)/1.2 "Jua Game","Game Korean",sans-serif;color:#60391f}
+#storyPlay img{height:clamp(35px,7dvh,60px);width:auto}
+#dashboard.storybook-entry{background:#edd2a6;border:3px solid #c39a62;gap:6px}
+.storybook-entry .entry-menu-icon{background:url('art/storybook/ui123/badge.webp') center/100% 100% no-repeat;padding:5% 5% 6%;height:40%;width:35%}
+.storybook-entry .entry-title{padding:8px 12px 10px;border:1px solid #c5a371;border-radius:18px;background:#fff3dced;color:#633c24;text-shadow:none}
+.storybook-entry .entry-title h2{font-size:clamp(24px,4.3vw,46px);color:#633c24;font-weight:400;text-shadow:none;margin:2px 0 7px}
+.storybook-entry .entry-title p{font:400 clamp(13px,2vw,22px)/1.25 "Jua Game","Game Korean",sans-serif;color:#735333;margin:0 0 10px}
+.storybook-entry #coverGo{min-height:43px;padding:6px 16px;font-weight:400;background:url('art/storybook/ui123/pill.webp') center/100% 100% no-repeat;border:0;box-shadow:0 2px 2px #6f4c2d30}
+.nav-art{width:clamp(15px,3vw,28px);height:clamp(15px,3vw,28px);object-fit:contain;vertical-align:middle}
+.weapon-slot .slot-icon{width:clamp(25px,4.8vw,54px);height:clamp(25px,4.8vw,54px);object-fit:contain}
+.weapon-slot{font-family:"Jua Game","Game Korean",sans-serif;font-weight:400}
+#dowonIntro .rescuecard,#rescueModal .rescuecard{background:linear-gradient(#fff7e8,#eed8b5);border:3px solid #bc945e;color:#65442c;border-radius:22px;font-family:"Jua Game","Game Korean",sans-serif;width:min(96%,520px);text-align:center}
+#dowonIntro .rescuecard h2,#rescueModal .rescuecard h2{color:#634123;font-weight:400;font-size:clamp(20px,3vw,30px)}
+#dowonIntro .rescuecard p,#rescueModal .rescuecard p{font-size:clamp(14px,2.2vw,20px);line-height:1.35;word-break:keep-all}
+#dowonIntro .bigcat,#rescueModal .bigcat{display:flex;justify-content:center;align-items:center;gap:10px;min-height:0;height:clamp(75px,22dvh,175px);background:none}
+#dowonIntro .bigcat img,#rescueModal .bigcat img{max-width:48%;height:100%;object-fit:contain}
+#dowonIntro .close,#rescueModal .close{display:flex;align-items:center;justify-content:center;gap:7px;background:url('art/storybook/ui123/pill.webp') center/100% 100% no-repeat;color:#613d23;border:0;min-height:43px;padding:5px 10px;font:400 clamp(14px,2.1vw,21px)/1.2 "Jua Game","Game Korean",sans-serif}
+#dowonIntro .close img,#rescueModal .close img{height:32px;width:35px;object-fit:contain}
+#rescueModal .rewardcoins{display:flex;align-items:center;justify-content:center;gap:6px;color:#9d6a24;font:400 clamp(18px,3vw,27px)/1.1 "Jua Game","Game Korean",sans-serif}
+#rescueModal .rewardcoins img{width:30px;height:30px;object-fit:contain}
+@media(max-width:680px) and (orientation:portrait){
+ #home:not([hidden]){padding:12px 6px 24px}.home-header{width:100%;flex-basis:clamp(65px,13dvh,105px);padding-top:12px}.home-header h1{font-size:clamp(27px,8vw,43px)}
+ #home .homePlayers{width:100%;height:clamp(150px,28dvh,260px);gap:5px}
+ #home .homePlayers button{padding:8% 7% 10%;font-size:24px}#home .homePlayers small{font-size:10px}
+ #home .home-scene{width:100%}#home .home-cats{gap:3px}
+ .storybook-opening .story-poster{width:100%}.storybook-opening .story-overlay span,.storybook-opening .story-overlay>div:nth-child(n+3) span{padding:3px;gap:2px;font-size:clamp(10px,3vw,14px);border-radius:9px;margin-bottom:2px}
+ .storybook-opening .story-overlay span img{width:23px;height:23px}
+ #dashboard.storybook-opening .story-top h2{font-size:clamp(19px,5vw,26px);padding:10px 4% 0}
+ .storybook-entry .entry-menu-icon{width:33%;height:32%;padding:6%;top:12%}
+ .storybook-entry .entry-title{width:88%;bottom:4%;padding:8px}
+ .storybook-entry .entry-title p{margin:0 auto 7px}
+}
+@media(max-height:500px) and (orientation:landscape){
+ #home:not([hidden]){padding:3px 8px 17px;gap:2px}.home-header{flex-basis:55px;width:55%;padding-top:8px}.home-header h1{font-size:30px}
+ #home .homePlayers{height:clamp(97px,33dvh,145px);width:min(62%,560px)}
+ #home .homePlayers button{padding:3% 6% 6%;font-size:20px}#home .homePlayers small{font-size:10px}
+ #home .cover-cat img{height:calc(100% - 17px);max-height:calc(100% - 17px)}#home .cover-cat span{font-size:11px;padding:2px 8px}
+ #dashboard.storybook-opening .story-top{height:45px}#dashboard.storybook-opening .story-top h2{font-size:23px;padding:6px 5% 0}
+ .storybook-opening .story-poster{width:min(100%,calc((94dvh - 130px) * 1.468))}
+ .storybook-opening .story-overlay span,.storybook-opening .story-overlay>div:nth-child(n+3) span{font-size:11px;padding:2px;margin-bottom:2px;border-radius:7px}
+ .storybook-opening .story-overlay span img{width:22px;height:22px}#storyPlay{font-size:18px;padding:2px 10px;min-height:34px}#storyPlay img{height:31px}
+ .storybook-entry .entry-title{padding:5px 8px;bottom:4%}.storybook-entry .entry-title h2{font-size:23px;margin:0 0 4px}.storybook-entry .entry-title p{font-size:13px;margin:0 0 4px}.storybook-entry #coverGo{min-height:34px;padding:3px 10px}
+ .weapon-slot .slot-icon{width:26px;height:26px}
+ #dowonIntro .close,#rescueModal .close{min-height:30px;padding:2px}#dowonIntro .close img,#rescueModal .close img{height:25px}
+}
+#hearts .life-heart{width:clamp(18px,3.6vw,32px);height:clamp(18px,3.6vw,32px);object-fit:contain;vertical-align:middle;margin:0 1px}
+#hearts .life-heart.lost{filter:grayscale(1);opacity:.26}
+@media(max-height:500px){#hearts .life-heart{width:19px;height:19px}}

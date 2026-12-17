@@ -24,3 +24,9 @@ Feeding refresh: ten new matching isolated cat poses for food and squeeze treats
 - Illustrated inventory selection, explicit buy confirmation, price and balance, merchant item descriptions and purchase feedback; optional Korean device speech when installed.
 - Existing weapon inventory, feeding behavior, coin costs and saved data preserved. Pet-shop purchases feed the selected cat immediately, as before; existing stocked treats are used first.
 - Corrected offline cache status check to current cache version.
+
+## v1.25
+- First screen: shared garden background, scalloped wooden player buttons, title plaque, named original kittens and matching props.
+- Dowon story: existing four-panel narrative preserved, now paired with small illustrated story icons and cream caption plates.
+- Entry covers, launch and rescue result dialogs, hearts and weapon buttons use the matching soft 3D icons; new UFO, rescue capsule, trophy and heart icons.
+- Existing story sequence, purchases, coins, learning, rescue logic and saved data continue unchanged.
