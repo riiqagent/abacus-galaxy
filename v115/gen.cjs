@@ -1,0 +1,4 @@
+require('./go-engine.js');const E=GoEngine, out=[],seen=new Set;let seed=123465;const rand=()=>((seed=(1664525*seed+1013904223)>>>0)/4294967296);
+for(let k=0;k<30000&&out.length<48;k++){let b=Array(25).fill(0);for(let i=0;i<12+Math.floor(rand()*7);i++){let a=E.play(b,Math.floor(rand()*25),i%2+1);if(a)b=a}
+for(let t of E.seq){if(b[t]!==2)continue;let g=E.group(b,t);if(g.stones[0]!==t&&Math.min(...g.stones)!==t)continue;if(g.stones.length<2||g.libs.length!==2)continue;let sol=E.seq.map(p=>[p,E.solve(b,t,p,2)]).filter(x=>x[1]&&!x[1].done);if(sol.length!==1)continue;let [p,s]=sol[0];if(s.reply<0)continue;let id=b.join('')+t;if(seen.has(id))continue;seen.add(id);out.push({b,t,p,reply:s.reply,answer:s.answer,hard:g.stones.length>=3||b.filter(Boolean).length>=15});break}}
+require('fs').writeFileSync('go-puzzles.js','window.DOWON_PUZZLES='+JSON.stringify(out)+';\n');console.log(out.length,out.filter(x=>x.hard).length)

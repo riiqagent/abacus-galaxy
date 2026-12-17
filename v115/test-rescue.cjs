@@ -1,0 +1,25 @@
+const assert=require('node:assert/strict'),vm=require('node:vm'),fs=require('node:fs');
+const key='cat-world-preview-dowon-park-v1';
+const source=fs.readFileSync(__dirname+'/cat-world.js','utf8');
+const map=new Map();
+const ctx={window:{},document:{getElementById:()=>({}),addEventListener(){},querySelectorAll:()=>[]},localStorage:{getItem:k=>map.get(k)??null,setItem:(k,v)=>map.set(k,v)},Date,Math,console};
+vm.createContext(ctx);
+function boot(){vm.runInContext(source,ctx);return ctx.window.CatWorld}
+let cw=boot();
+assert.equal(cw.highestCleared(),0);
+assert.equal(cw.stageComplete(2),null,'cannot skip stage');
+assert.equal(cw.stageComplete(1),'치즈');
+for(let i=0;i<50;i++)assert.equal(cw.stageComplete(1),null);
+assert.equal(cw.rescueCount(),1);
+cw=boot();assert.equal(cw.stageComplete(1),null,'reload persists rescue');
+for(let n=2;n<=20;n++)assert(cw.stageComplete(n));
+assert.equal(cw.highestCleared(),20);assert.equal(cw.rescueCount(),20);
+let p=JSON.parse(map.get(key));assert.equal(new Set(p.pending.map(c=>c.id)).size,20);
+assert.equal(new Set(p.pending.map(c=>c.stage)).size,20);
+assert.equal(cw.hasLetter(),false,'pending cats not eligible');
+p.foster=p.pending.splice(0,19);map.set(key,JSON.stringify(p));assert.equal(cw.hasLetter(),false);
+p.foster.push(p.pending.shift());map.set(key,JSON.stringify(p));assert.equal(cw.hasLetter(),true,'20 transferred foster cats trigger letter');
+p.adopted.push(p.foster.shift());map.set(key,JSON.stringify(p));assert.equal(cw.hasLetter(),false);assert.equal(cw.rescueCount(),20,'adoption does not reduce total');assert.equal(cw.stageComplete(1),null);
+assert(cw.stageComplete(21));p=JSON.parse(map.get(key));p.foster.push(p.pending.shift());p.declinedUntil=p.clears+2;map.set(key,JSON.stringify(p));assert.equal(cw.hasLetter(),false);for(let i=0;i<10;i++)cw.stageComplete(1);assert.equal(cw.hasLetter(),false);cw.stageComplete(22);assert.equal(cw.hasLetter(),false);cw.stageComplete(23);assert.equal(cw.hasLetter(),true);
+map.set(key,JSON.stringify({total:3,clears:18,foster:[{id:'f1'}],pending:[{id:'f2'}],adopted:[{id:'f3'}]}));cw=boot();assert.equal(cw.highestCleared(),3);assert.equal(cw.stageComplete(3),null);assert(cw.stageComplete(4));p=JSON.parse(map.get(key));assert.equal(p.total,4);assert.equal(p.foster.length,1);assert.equal(p.pending.length,2);assert.equal(p.adopted.length,1);
+console.log('PASS: sequential rescue, replay, reload, 20-foster threshold, adoption, cooldown, legacy migration');
