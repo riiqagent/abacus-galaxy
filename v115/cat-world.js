@@ -42,7 +42,7 @@ function cats(){return mode==='juwon'?catDefs:[catDefs[0],...parkData().foster]}
 function chosen(){return cats().find(c=>c.id===selected)||cats()[0]}
 function loadCare(){pets=read(careKey(),{});legacy=read(petKey(),{food:0,snack:0,lastFed:0});if(!pets.doyu&&legacy.lastFed)pets.doyu={fed:legacy.lastFed};}
 function saveCare(){save(careKey(),pets);save(petKey(),legacy)}
-function iconCat(c){const color=['orange','black','brown','gray','cream'].includes(c.color)?c.color:'cream';return '<span class="cw-cat '+color+'"><img src="art/'+color+'.webp" draggable="false" alt=""></span>'}
+function iconCat(c){const color=['orange','black','brown','gray','cream'].includes(c.color)?c.color:'cream';return '<span class="cw-cat '+color+'"><img src="art/storybook/'+color+'.webp" draggable="false" alt=""></span>'}
 function head(title,back){return '<div class="cw-nav"><button id="cwBack">'+back+'</button><strong>'+title+'</strong><button data-music>♫</button><button data-effects>🔊</button><span class="cw-money">🪙 <b id="cwCoins">'+coins()+'</b></span></div>'}
 function setView(name,html){screen=name;root.innerHTML=html;window.GameMusic.sync();$('cwBack').onclick=back}
 function updateWallet(){let e=$('cwCoins');if(e)e.textContent=coins()}

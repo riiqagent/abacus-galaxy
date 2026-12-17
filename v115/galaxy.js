@@ -35,7 +35,7 @@ function playLaunchSound(){if(!window.GameMusic?.effects())return;
   if(audio.state==='running')play();
   else audio.resume().then(play).catch(()=>{});
 }
-function cat(m,targetId='cat'){if(targetId==='cat'){if(m===catShown)return;catShown=m;}let el=$(targetId);el.setAttribute('data-emotion',m);el.innerHTML='<image href="art/cream.webp" x="5" y="4" width="90" height="92" preserveAspectRatio="xMidYMid meet"/>'+(m==='worried'||m==='shock'?'<text x="83" y="24" font-size="20" font-weight="bold" fill="#f07838">!</text>':m==='happy'?'<text x="83" y="24" font-size="18" fill="#ffba39">★</text>':'');}
+function cat(m,targetId='cat'){if(targetId==='cat'){if(m===catShown)return;catShown=m;}let el=$(targetId);el.setAttribute('data-emotion',m);el.innerHTML='<image href="art/storybook/cream.webp" x="5" y="4" width="90" height="92" preserveAspectRatio="xMidYMid meet"/>'+(m==='worried'||m==='shock'?'<text x="83" y="24" font-size="20" font-weight="bold" fill="#f07838">!</text>':m==='happy'?'<text x="83" y="24" font-size="18" fill="#ffba39">★</text>':'');}
 
 const STAGE_GOAL=20, MID_AT=7, FINAL_AT=12;
 let player=null,bestScore=0,answerValue=0,countLimit=5;let goFeedbackTimer=0;let goQuestion=false,goCells=[],goTargets=[],goWhite=-1,goGroup=[],goCaptured=[],goPlaced=-1,goAdvanceAt=0,goCaptureAt=0;

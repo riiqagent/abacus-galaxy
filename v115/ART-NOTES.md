@@ -3,3 +3,6 @@ Rebuild of the v1.15 preview at the same URL (storage keys retained). Original c
 
 ## v1.19 environment art direction
 Existing character sprites and interactive UI remain unaltered. The environment illustrations use background-only screen blending to lift dark ink, reduce visual competition and preserve colorful highlights. Hub tiles and entrance covers retain stronger contrast than the central character scene; space keeps a cool ambient tint. No game rules or saved-state keys changed.
+
+## v1.20 storybook edition
+New original seven-character transparent sprite atlas and six minimal painterly background scenes generated with built-in ImageGen, using the user's four-panel reference as art direction. Cropped and exported to art/storybook; the four-panel attachment itself (unchanged image bytes) is story.webp, with live Korean captions placed in HTML to cover capture controls. Story appears every time Dowon is selected from home; returning from a feature skips the story. Headings use an offline Noto Serif CJK KR subset, UI uses Noto Sans CJK KR subset; both OFL license notices included. Existing rules, names, coin balance and saved-state keys unchanged.

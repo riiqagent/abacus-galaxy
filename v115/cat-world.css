@@ -26,8 +26,8 @@
 @media(max-width:600px){.dash-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr 1fr}.dash-center{grid-column:1/3;grid-row:1;min-height:100px;align-content:center}.dash-tile{min-height:90px}.dash-grid{gap:8px}.dash-cat span{font-size:39px}#dashTalk{margin:0}}
 
 /* v1.16 original illustrated storybook game art */
-#home::before{background:linear-gradient(#162b4950,#162b4960),url('art/park.webp') center/cover;filter:none;inset:0}
-#home .home-scene{background:linear-gradient(0deg,#31532e44,transparent 40%),url('art/park.webp') center 52%/cover;border:0;overflow:hidden}
+#home::before{background:linear-gradient(#162b4950,#162b4960),url('art/storybook/park.webp') center/cover;filter:none;inset:0}
+#home .home-scene{background:linear-gradient(0deg,#31532e44,transparent 40%),url('art/storybook/park.webp') center 52%/cover;border:0;overflow:hidden}
 .home-cats{position:absolute;display:flex;align-items:flex-end;justify-content:center;gap:clamp(8px,3vw,36px);left:6%;right:6%;top:9%;height:56%;padding:4px}
 .home-cats img{max-width:30%;max-height:100%;object-fit:contain;filter:drop-shadow(0 7px 3px #26351a55)}
 .home-cats img:nth-child(2){transform:translateY(-4%) scale(1.08)}
@@ -42,11 +42,11 @@
 .dash-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr) minmax(0,1fr);grid-template-rows:minmax(0,1fr) minmax(0,1fr);gap:12px;min-height:0}
 .dash-tile{position:relative;display:flex;align-items:stretch;justify-content:flex-end;min-height:0;overflow:hidden;padding:0;background-position:center;background-size:cover;border:3px solid #fff9e8;border-radius:18px;box-shadow:0 4px 0 #b7834d;isolation:isolate}
 .dash-tile:active{transform:scale(.98)}
-.art-space{background-image:url('art/space.webp')}.art-park{background-image:url('art/park.webp')}.art-workshop{background-image:url('art/workshop.webp')}.art-shop{background-image:url('art/shop.webp')}.art-room{background-image:url('art/room.webp')}.art-walk{background-image:url('art/walk.webp')}
+.art-space{background-image:url('art/storybook/space.webp')}.art-park{background-image:url('art/storybook/park.webp')}.art-workshop{background-image:url('art/storybook/workshop.webp')}.art-shop{background-image:url('art/storybook/shop.webp')}.art-room{background-image:url('art/storybook/room.webp')}.art-walk{background-image:url('art/storybook/walk.webp')}
 .tile-caption{width:100%;padding:clamp(8px,1.7vw,15px) 5px 8px;background:linear-gradient(transparent,#231d27e8 40%);color:#fff7d9;display:flex;flex-direction:column;gap:2px;text-shadow:0 2px 2px #211610}
 .tile-caption b{font-weight:950;line-height:1.12;font-size:clamp(15px,2.7vw,25px)}.tile-caption small{color:#fff2b2;font-size:clamp(10px,1.5vw,16px)}
-.dash-center{position:relative;display:flex;align-items:center;justify-content:flex-end;flex-direction:column;gap:6px;overflow:hidden;padding:12px;background:center/cover url('art/park.webp');border:3px solid #fff9e8;box-shadow:0 4px 0 #b7834d;isolation:isolate}
-.dash-center.room{background-image:url('art/room.webp')}.dash-center::before{content:'';position:absolute;inset:0;background:linear-gradient(transparent 40%,#59371844);z-index:-1}
+.dash-center{position:relative;display:flex;align-items:center;justify-content:flex-end;flex-direction:column;gap:6px;overflow:hidden;padding:12px;background:center/cover url('art/storybook/park.webp');border:3px solid #fff9e8;box-shadow:0 4px 0 #b7834d;isolation:isolate}
+.dash-center.room{background-image:url('art/storybook/room.webp')}.dash-center::before{content:'';position:absolute;inset:0;background:linear-gradient(transparent 40%,#59371844);z-index:-1}
 .dash-characters{position:relative;display:flex;align-items:flex-end;justify-content:center;width:100%;height:80%;gap:3px;min-height:0}
 .dash-avatar{object-fit:contain;max-height:95%;width:48%;filter:drop-shadow(0 5px 2px #40251a45);align-self:flex-end}
 .dash-cat{display:flex;align-items:center;justify-content:flex-end;flex-direction:column;min-width:0;max-width:50%;flex:1;padding:0;gap:4px;border:0;color:#754b2b;background:transparent;box-shadow:none}
@@ -63,7 +63,7 @@
 .story-frame b{padding:9px 5px;background:#fff3d4;width:100%;color:#563d2b;font-size:clamp(12px,2vw,19px)}
 .comic{min-height:0;grid-template-rows:minmax(0,1fr) minmax(0,1fr)}
 #catWorld{background:#fff2d4;color:#62422e;border:3px solid #c08a52;border-radius:22px}
-.cw-scene.park{background:url('art/park.webp') center 58%/cover;border-color:#7caa53}.cw-scene.house{background:url('art/room.webp') center 65%/cover;border-color:#c79a67}.cw-scene.shop{background:url('art/shop.webp') center 65%/cover;border-color:#c79a67}
+.cw-scene.park{background:url('art/storybook/park.webp') center 58%/cover;border-color:#7caa53}.cw-scene.house{background:url('art/storybook/room.webp') center 65%/cover;border-color:#c79a67}.cw-scene.shop{background:url('art/storybook/shop.webp') center 65%/cover;border-color:#c79a67}
 .cw-decor{display:none}
 .cw-cats{padding:8px 12px 2px;max-height:90%;gap:6px}.cw-cat{width:clamp(66px,13vw,158px);aspect-ratio:1;display:inline-flex;align-items:flex-end;justify-content:center}
 .cw-cat img{width:100%;height:100%;object-fit:contain;object-position:bottom;display:block;pointer-events:none}
@@ -71,8 +71,8 @@
 #catWorld .cw-catbtn.chosen{border-color:#f9d34a;background:#fff9e340;box-shadow:0 0 10px #ffe6a866}
 .cw-catbtn b{background:#fff5dc;border:1px solid #daac6a;border-radius:9px;padding:3px 9px;font-weight:900}
 .cw-bubble{background:#fff8e6e8!important;box-shadow:0 2px #7f5d3544}
-.cw-playfield{background:url('art/room.webp') center 64%/cover}.cw-playfield::before{content:none}
-.cw-maze{background:#f9e8b8 url('art/walk.webp') center/cover;border:5px solid #4c763c;border-radius:16px;box-shadow:0 5px 0 #304e2f}
+.cw-playfield{background:url('art/storybook/room.webp') center 64%/cover}.cw-playfield::before{content:none}
+.cw-maze{background:#f9e8b8 url('art/storybook/walk.webp') center/cover;border:5px solid #4c763c;border-radius:16px;box-shadow:0 5px 0 #304e2f}
 .cw-maze-cell{background:#fff1c9e8;border-width:3px;border-radius:2px;box-shadow:none}.cw-maze-cell.trail{background:#b7e38be8}.cw-maze-cell.current{background:#fbd16f;box-shadow:inset 0 0 0 2px #cb8833}
 .cw-maze-cell .cw-cat{width:88%;height:88%;aspect-ratio:1;filter:drop-shadow(0 2px 1px #69451c44)}
 #cat[data-emotion="happy"] image{animation:cw-bounce .4s ease;transform-origin:center bottom}#cat[data-emotion="worried"] image{filter:saturate(.75)}
@@ -129,7 +129,7 @@
 
 /* v1.18 full illustrated location entrance covers */
 .entry-cover{position:relative;isolation:isolate;display:flex;flex:1;min-height:0;overflow:hidden;background:center/cover;border:3px solid #fff6de;border-radius:18px;box-shadow:0 4px 0 #ba8a56;color:#fff9de}
-.entry-space{background-image:url('art/space.webp');background-position:center 48%}.entry-park{background-image:url('art/park.webp');background-position:center 50%}.entry-workshop{background-image:url('art/workshop.webp')}.entry-shop{background-image:url('art/shop.webp')}.entry-room{background-image:url('art/room.webp');background-position:center 55%}.entry-walk{background-image:url('art/walk.webp');background-position:center 55%}
+.entry-space{background-image:url('art/storybook/space.webp');background-position:center 48%}.entry-park{background-image:url('art/storybook/park.webp');background-position:center 50%}.entry-workshop{background-image:url('art/storybook/workshop.webp')}.entry-shop{background-image:url('art/storybook/shop.webp')}.entry-room{background-image:url('art/storybook/room.webp');background-position:center 55%}.entry-walk{background-image:url('art/storybook/walk.webp');background-position:center 55%}
 .entry-cover::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#251c15b0,transparent 58%),linear-gradient(0deg,#39281cce 0%,transparent 48%)}
 .entry-top{position:absolute;left:12px;right:12px;top:12px;display:flex;gap:6px;align-items:center;z-index:2}
 .entry-top button,.entry-top .dash-money{background:#fff8e8;color:#60432f;border:2px solid #dcbb7e;border-radius:12px;padding:8px 12px;font-size:clamp(12px,1.7vw,18px);font-weight:850}
@@ -146,11 +146,11 @@
 #coverGo{border:3px solid #fff4c6;background:linear-gradient(#ffcf63,#e89b37);color:#55351c;box-shadow:0 5px 0 #9d5c2e;border-radius:16px;min-height:54px;padding:12px 21px;font-size:clamp(18px,2.7vw,27px);font-weight:950;text-shadow:none;white-space:normal}
 #coverGo:active{transform:translateY(3px);box-shadow:0 2px #9d5c2e}
 #shopModal .dialog{background:linear-gradient(#fff4d7 0 100%);color:#60432e;border:3px solid #c28a54;box-shadow:0 8px 24px #1b223d90}
-#shopModal h2{padding:14px 8px;min-height:clamp(64px,13dvh,124px);display:flex;align-items:flex-end;justify-content:center;margin:0 0 6px;border-radius:11px;background:linear-gradient(transparent,#251b35cc),url('art/workshop.webp') center 45%/cover;color:#fff4dc;text-shadow:0 2px #34203b;font-size:clamp(19px,3vw,30px)}
+#shopModal h2{padding:14px 8px;min-height:clamp(64px,13dvh,124px);display:flex;align-items:flex-end;justify-content:center;margin:0 0 6px;border-radius:11px;background:linear-gradient(transparent,#251b35cc),url('art/storybook/workshop.webp') center 45%/cover;color:#fff4dc;text-shadow:0 2px #34203b;font-size:clamp(19px,3vw,30px)}
 @media(max-width:680px) and (orientation:portrait){.entry-cover::after{background:linear-gradient(0deg,#291d18e8 0%,#362b2388 29%,transparent 57%)}.entry-top{left:7px;right:7px;top:7px}.entry-top button,.entry-top .dash-money{padding:6px 8px;font-size:12px}.entry-characters,.entry-cover.juwon .entry-characters{left:6%;right:6%;width:88%;height:55%;top:13%;bottom:auto;justify-content:center}.entry-title{bottom:5%;left:6%;width:88%;text-align:center}.entry-title p{margin:0 auto 13px}.entry-title h2{font-size:clamp(27px,7vw,43px)}#coverGo{width:min(100%,320px)}}
 @media(max-height:500px) and (orientation:landscape){.entry-title h2{font-size:clamp(24px,4vw,39px)}.entry-title p{font-size:13px;margin-bottom:12px}#coverGo{min-height:39px;padding:6px 12px;font-size:17px}.entry-top{top:5px;left:6px;right:6px}.entry-top button,.entry-top .dash-money{padding:5px 8px}}
 
-/* v1.19: atmospheric scenery; paint the environment only, never the sprites.
+/* v1.20: atmospheric scenery; paint the environment only, never the sprites.
    Screen blending lifts the darkest ink lines most while preserving highlights. */
 .dash-tile {
   background-color:#5b574e;
@@ -189,3 +189,37 @@
   background-color:#827266;
   background-blend-mode:normal,screen;
 }
+
+/* v1.20 — storybook edition: clean, airy environments and tactile characters. */
+body {font-family:"Game Korean","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif}
+body,button,select {letter-spacing:-.025em}
+#dashboard,#catWorld {background:linear-gradient(145deg,#fffaf1,#f2e5d1);border:1px solid #e5d7bd;box-shadow:0 12px 35px #38281726}
+.dash-top h2,.homeCopy h1,.entry-title h2,.story-top h2 {font-family:"Storybook Korean","AppleMyungjo","Noto Serif KR",serif;letter-spacing:-.045em;font-weight:700}
+.dash-tile,.dash-center,.entry-cover {border:2px solid #fffaf4;box-shadow:0 4px 10px #533b2226}
+.dash-tile {background-color:#393630; background-blend-mode:screen}
+.dash-tile.art-space{background-color:#202d48}
+.dash-center,.cw-scene.park,.cw-scene.house,.cw-scene.shop,.cw-playfield {background-color:#403930;background-blend-mode:screen}
+.dash-center.room,.cw-scene.house,.cw-playfield {background-color:#3c352b}
+.dash-center::before {background:linear-gradient(transparent 50%,#fbf2dc22)}
+.entry-cover {background-color:#3d3730;background-blend-mode:screen}
+.entry-space {background-color:#202d48}
+.entry-room,.entry-workshop,.entry-shop {background-color:#44392d}
+.entry-cover::after {background:linear-gradient(90deg,#1e263a9c,transparent 65%),linear-gradient(0deg,#2b251f9c,transparent 58%)}
+.tile-caption {background:linear-gradient(transparent,#2e302dc7 45%);color:#fff9ec}
+.tile-caption b {font-weight:800}
+.dash-top button,.dash-money {border:1px solid #e0cdb1;box-shadow:none}
+.dash-cat b,#dashTalk {background:#fff9eced;border:1px solid #e8d8bd;box-shadow:none}
+#coverGo,.dash-primary {border:1px solid #e0a94b;background:linear-gradient(#ffe2a5,#f1bd66);color:#5d4127;box-shadow:0 3px #be8b48;font-weight:800}
+.story-poster-wrap {flex:1;min-height:0;display:grid;place-items:center;overflow:hidden}
+.story-poster {position:relative;width:min(100%,calc((94dvh - 130px) * 1.472));aspect-ratio:474/322;overflow:hidden;border-radius:14px;box-shadow:0 5px 12px #5a462c3b;isolation:isolate;background:#e6d8bd}
+.story-poster>img {display:block;width:100%;height:100%;object-fit:contain}
+.story-overlay {display:grid;position:absolute;inset:0;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;pointer-events:none}
+.story-overlay>div {display:flex;align-items:flex-end;justify-content:center;min-width:0}
+.story-overlay span {width:100%;text-align:center;padding:clamp(5px,1.5vh,12px) 4px;background:#352d24e8;color:#fff7e6;font-size:clamp(11px,1.9vw,17px);font-weight:750;line-height:1.25;text-shadow:0 1px 2px #302618}
+.story-top h2 {color:#674935}
+#storyPlay {font-size:clamp(17px,2.8vw,24px);min-height:44px;padding:9px 15px}
+@media(max-width:680px) and (orientation:portrait){.story-poster{width:100%}.story-overlay span{font-size:clamp(10px,3vw,15px);padding:7px 2px}.entry-cover::after{background:linear-gradient(0deg,#2b251fe8,transparent 65%)}}
+@media(max-height:480px){.story-poster{width:min(100%,calc((94dvh - 106px) * 1.472))}.story-overlay span{padding:4px 2px;font-size:clamp(10px,1.5vw,13px)}#storyPlay{padding:6px;min-height:34px}}
+@font-face{font-family:"Storybook Korean";src:url('art/storybook/story-serif.woff') format('woff');font-weight:700;font-display:swap}
+@font-face{font-family:"Game Korean";src:url('art/storybook/game-sans.woff') format('woff');font-weight:400;font-display:swap}
+.story-overlay>div:nth-child(n+3) span{min-height:29%;display:grid;place-items:center}
